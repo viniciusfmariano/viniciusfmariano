@@ -57,6 +57,7 @@ Priorizo soluções resilientes, simples de operar e seguras por padrão (govern
 ### Featured Projects
 
 - 🌐 **[portfolio-dev](https://github.com/viniciusfmariano/portfolio-dev)** — Developer portfolio built with **Next.js + Tailwind CSS v4** (*Dark Slate & Emerald*), showcasing Software Engineering, Applied AI, Automation, and Infrastructure projects.
+- 🔒 **[gerenciador-pf-template](https://github.com/viniciusfmariano/gerenciador-pf-template)** — Offline-first personal finance web app template (**Python · Flask · Waitress · SQLite**) with isolated vault storage, PBKDF2-HMAC-SHA256 auth, CSRF/rate-limit protection, SHA-256 deduplicated OFX/CSV importer, and audited AI summary endpoint.
 - Ongoing organization: new public repositories with sanitized scripts and technical studies expanding the pillars above.
 
 <!-- Enable once public repositories are available. Prefer self-hosting
