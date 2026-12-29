@@ -4,21 +4,21 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/viniciusfmariano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
-  <a href="https://www.linkedin.com/services/page/a28b233493a52348a2/"><img src="https://img.shields.io/badge/B2B_Services-10B981?style=for-the-badge&logo=linkedin&logoColor=white" alt="B2B Services" height="28"></a>
+  <a href="https://www.linkedin.com/services/page/a28b233493a52348a2/"><img src="https://img.shields.io/badge/B2B_Services-10B981?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="B2B Services" height="28"></a>
   <a href="mailto:viniciusfmariano@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" height="28"></a>
-  <img src="https://img.shields.io/badge/Remote-US%20%C2%B7%20EU%20%C2%B7%20BR%20(UTC--3)-0F172A?style=for-the-badge" alt="Remote US EU BR UTC-3" height="28">
+  <img src="https://img.shields.io/badge/Remote-Worldwide-0F172A?style=for-the-badge&logo=globe&logoColor=white" alt="Remote Worldwide" height="28">
 </p>
 
 ### About
 
-I'm an **AI & Full-Stack Engineer** based in **São Paulo, Brazil (UTC-3)** with **4–6 hours of direct daily overlap** with US (EST/CST) and European (UK/CET) teams. I build secure web applications, modular REST APIs, Python/SQL automation, computer vision media pipelines, and **CLI-driven AI agent workflows** (Agentic CLI / Copilot) — backed by hands-on corporate IT infrastructure and cybersecurity experience (**GDPR & LGPD**).
+I'm an **AI & Full-Stack Engineer** focused on building secure web applications, modular REST APIs, Python/SQL automation, computer vision media pipelines, and **CLI-driven AI agent workflows** (Agentic CLI / Copilot) — backed by hands-on corporate IT infrastructure and cybersecurity experience (**GDPR & LGPD**).
 
 I prioritize resilient, auditable, easy-to-operate systems that are **secure by default** (granular RBAC, strong password hashing, zero-leak gateways, strict HTTP headers, and automated PII redaction).
 
 <details>
 <summary><b>🇧🇷 Resumo em Português</b></summary>
 <br>
-Engenheiro de IA & Full-Stack focado em aplicações web seguras (<b>TypeScript, React 19, Next.js, Flask, PostgreSQL, SQLite</b>), fluxos multiagente via <b>AI CLI (Copilot)</b>, pipelines automatizados de mídia (<b>OpenCV, Pillow, NumPy, FFmpeg</b>) e segurança de aplicações (<b>RBAC, PBKDF2/scrypt, JWT, CSRF, zero-leak gateways</b>) em conformidade com <b>LGPD & GDPR</b>. Base em São Paulo (<b>UTC-3</b>), disponível para contratos remotos PJ/B2B no Brasil, EUA e Europa.
+Engenheiro de IA & Full-Stack focado em aplicações web seguras (<b>TypeScript, React 19, Next.js, Flask, PostgreSQL, SQLite</b>), fluxos multiagente via <b>AI CLI (Copilot)</b>, pipelines automatizados de mídia (<b>OpenCV, Pillow, NumPy, FFmpeg</b>) e segurança de aplicações (<b>RBAC, PBKDF2/scrypt, JWT, CSRF, zero-leak gateways</b>) em conformidade com <b>LGPD & GDPR</b>. Disponível para contratos remotos PJ/B2B.
 </details>
 
 ### Tech Stack
@@ -70,7 +70,6 @@ Engenheiro de IA & Full-Stack focado em aplicações web seguras (<b>TypeScript,
 
 ### Availability
 
-- **Open to:** Remote B2B / International Contractor roles & technical consulting (**US · EU · BR**)
-- **Timezone:** `UTC-3` (São Paulo, Brazil — 4–6h overlap with US East/Central & UK/CET)
+- **Open to:** Remote B2B / International Contractor roles & technical consulting
 - **Languages:** Portuguese (Native) · English (Advanced) · Spanish (Basic)
 - **LinkedIn:** [linkedin.com/in/viniciusfmariano](https://www.linkedin.com/in/viniciusfmariano/) · [B2B Services](https://www.linkedin.com/services/page/a28b233493a52348a2/)
